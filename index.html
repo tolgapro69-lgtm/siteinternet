@@ -3,15 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayrton — Cabinet de gestion de patrimoine</title>
-  <meta name="description" content="Ayrton, cabinet indépendant de gestion de patrimoine. Conseil sur mesure : protection de la famille, optimisation fiscale, retraite, immobilier, épargne et transmission.">
+  <title>Ayrton — Gestion de Patrimoine | Prenez les bonnes décisions financières</title>
+  <meta name="description" content="Ayrton, cabinet indépendant de gestion de patrimoine. Retraite, fiscalité, épargne, immobilier, transmission : des solutions sur mesure pour concrétiser vos objectifs.">
   <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=Julius+Sans+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Julius+Sans+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- ======= BARRE SUPÉRIEURE ======= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-links">
+        <a href="tel:+33123456789">01 23 45 67 89</a>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <a href="mailto:contact@ayrton-patrimoine.fr">contact@ayrton-patrimoine.fr</a>
+      </div>
+      <div class="topbar-links">
+        <a href="#contact">Simuler mon projet</a>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <a href="#espace-client">Espace client</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ======= EN-TÊTE ======= -->
   <header class="site-header" id="haut">
@@ -22,12 +38,39 @@
       </a>
 
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
-        <a href="#cabinet">Le cabinet</a>
-        <a href="#expertises">Nos expertises</a>
-        <a href="#approche">Notre approche</a>
-        <a href="#temoignages">Témoignages</a>
-        <a href="#contact">Contact</a>
-        <a href="#contact" class="btn btn-gold nav-cta">Prendre rendez-vous</a>
+        <div class="nav-item has-menu">
+          <button class="nav-link menu-trigger" aria-expanded="false" aria-controls="menu-solutions">
+            Nos solutions
+            <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega-menu" id="menu-solutions">
+            <div class="mega-col">
+              <p class="mega-title">Objectifs</p>
+              <a href="#objectifs">Préparer sa retraite</a>
+              <a href="#objectifs">Protéger sa famille</a>
+              <a href="#objectifs">Optimiser sa fiscalité</a>
+              <a href="#objectifs">Financer des études</a>
+              <a href="#objectifs">Organiser son épargne</a>
+              <a href="#objectifs">Épargner durable</a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-title">Solutions</p>
+              <a href="#contact">Assurance vie</a>
+              <a href="#contact">PER</a>
+              <a href="#contact">Prévoyance</a>
+              <a href="#contact">SCPI &amp; immobilier</a>
+              <a href="#contact">Private equity</a>
+              <a href="#contact">Finance responsable</a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="#comprendre">Comprendre la gestion de patrimoine</a>
+        <a class="nav-link" href="#articles">Le blog</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <div class="nav-buttons">
+          <a href="#espace-client" class="btn btn-outline">Espace client</a>
+          <a href="#contact" class="btn btn-gold">Prendre RDV</a>
+        </div>
       </nav>
 
       <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
@@ -40,236 +83,318 @@
 
     <!-- ======= HÉRO ======= -->
     <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <img src="assets/logo-mark.svg" alt="" class="hero-watermark" aria-hidden="true">
       <div class="container hero-inner">
-        <p class="eyebrow reveal">Cabinet indépendant de gestion de patrimoine</p>
-        <h1 class="reveal delay-1">Prenez les bonnes<br>décisions patrimoniales.</h1>
-        <p class="hero-sub reveal delay-2">
-          Ayrton accompagne particuliers, familles et chefs d'entreprise dans l'organisation,
-          l'optimisation et la transmission de leur patrimoine. Un conseil indépendant,
-          sur mesure et dans la durée.
-        </p>
-        <div class="hero-actions reveal delay-3">
-          <a href="#contact" class="btn btn-gold">Prendre rendez-vous</a>
-          <a href="#expertises" class="btn btn-ghost">Découvrir nos expertises</a>
+        <div class="hero-text">
+          <h1 class="reveal">Décidez de votre avenir<br><em>en toute confiance&nbsp;!</em></h1>
+          <p class="hero-sub reveal delay-1">
+            Avec des solutions sur mesure et l'expertise d'un cabinet indépendant,
+            chaque décision stratégique pour votre avenir devient claire et accessible.
+          </p>
+          <div class="hero-actions reveal delay-2">
+            <a href="#contact" class="btn btn-gold btn-lg">Simuler mon projet</a>
+            <a href="#objectifs" class="btn btn-outline btn-lg">Découvrir nos solutions</a>
+          </div>
+          <div class="hero-social reveal delay-3">
+            <span>Suivez-nous</span>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.2v.1M10.5 17.5v-8m0 3.2c0-2 1.6-3.2 3.3-3.2 1.9 0 3.2 1.4 3.2 3.6v4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8.5H13c-.8 0-1.5.7-1.5 1.5v10m-2.5-7h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M15.5 4.5h-2A3.5 3.5 0 0 0 10 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 9.5 4 2.5-4 2.5Z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-2" aria-hidden="true">
+          <div class="hero-blob">
+            <img src="assets/logo-mark.svg" alt="" class="hero-logo">
+          </div>
+          <div class="float-chip chip-1">
+            <span class="chip-icon">★</span>
+            <span><strong>4,9/5</strong><br>satisfaction client</span>
+          </div>
+          <div class="float-chip chip-2">
+            <span class="chip-icon">✓</span>
+            <span><strong>Indépendant</strong><br>&amp; réglementé</span>
+          </div>
+          <div class="float-chip chip-3">
+            <span class="chip-icon">€</span>
+            <span><strong>1er RDV offert</strong><br>et sans engagement</span>
+          </div>
         </div>
       </div>
-      <a href="#chiffres" class="scroll-hint" aria-label="Faire défiler vers le bas">
-        <span></span>
-      </a>
-    </section>
 
-    <!-- ======= CHIFFRES CLÉS ======= -->
-    <section class="stats" id="chiffres">
-      <div class="container stats-grid">
+      <div class="container stats-row">
         <div class="stat reveal">
-          <span class="stat-number" data-count="15" data-suffix="+">0</span>
-          <span class="stat-label">années d'expérience</span>
+          <span class="stat-number">850<sup>+</sup></span>
+          <p>familles déjà accompagnées par le cabinet Ayrton</p>
         </div>
         <div class="stat reveal delay-1">
-          <span class="stat-number" data-count="850" data-suffix="+">0</span>
-          <span class="stat-label">familles accompagnées</span>
+          <span class="stat-number">120&nbsp;M€</span>
+          <p>d'encours conseillés depuis la création du cabinet</p>
         </div>
         <div class="stat reveal delay-2">
-          <span class="stat-number" data-count="120" data-suffix="&nbsp;M€">0</span>
-          <span class="stat-label">d'encours conseillés</span>
-        </div>
-        <div class="stat reveal delay-3">
-          <span class="stat-number" data-count="98" data-suffix="&nbsp;%">0</span>
-          <span class="stat-label">de clients satisfaits</span>
+          <span class="stat-number">4,9/5</span>
+          <p>une satisfaction client garantie&nbsp;!</p>
         </div>
       </div>
     </section>
 
-    <!-- ======= LE CABINET ======= -->
-    <section class="section cabinet" id="cabinet">
+    <!-- ======= 3 ÉTAPES ======= -->
+    <section class="section etapes" id="etapes">
+      <div class="container">
+        <h2 class="center reveal">Une solution pensée pour<br>concrétiser <em>vos objectifs</em></h2>
+        <div class="etapes-grid">
+          <article class="etape-card reveal">
+            <span class="etape-badge">Étape 1</span>
+            <h3>Se projeter</h3>
+            <p class="etape-lead">Je me pose les bonnes questions&nbsp;!</p>
+            <p>Quels sont mes objectifs&nbsp;? Retraite, fiscalité, épargne, immobilier, transmission…</p>
+            <a href="#contact" class="link-arrow">Simuler mon projet</a>
+          </article>
+          <article class="etape-card reveal delay-1">
+            <span class="etape-badge">Étape 2</span>
+            <h3>S'informer</h3>
+            <p class="etape-lead">Je m'informe pour mieux décider.</p>
+            <p>Quels sont mes besoins et mes priorités&nbsp;? Quelles solutions existent&nbsp;?</p>
+            <a href="#comprendre" class="link-arrow">Comprendre la gestion de patrimoine</a>
+          </article>
+          <article class="etape-card reveal delay-2">
+            <span class="etape-badge">Étape 3</span>
+            <h3>Se faire accompagner</h3>
+            <p class="etape-lead">Je choisis d'être bien entouré.</p>
+            <p>Quelles sont les prochaines étapes pour avancer concrètement&nbsp;?</p>
+            <a href="#contact" class="link-arrow">Prendre RDV avec un Conseiller</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= OBJECTIFS / PROJETS DE VIE ======= -->
+    <section class="section objectifs" id="objectifs">
+      <div class="container">
+        <h2 class="center reveal">Une approche adaptée<br>à <em>vos projets de vie</em></h2>
+        <p class="section-sub center reveal delay-1">
+          Avec l'accompagnement Ayrton, donnez du sens à votre épargne, quel que soit votre budget.
+        </p>
+
+        <div class="objectifs-grid">
+          <article class="obj-card reveal">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Préparer sa retraite</h3>
+            <p>Construire dès aujourd'hui des revenus complémentaires pour maintenir votre niveau de vie et financer vos projets, sans dépendre de la seule pension légale.</p>
+            <p class="obj-goal">Objectif&nbsp;: aborder demain librement et sereinement.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="obj-card reveal delay-1">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19h16M6 16l4-5 3.5 3L18 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.5 8H18v2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Optimiser sa fiscalité</h3>
+            <p>Réduire votre impôt sur le revenu, améliorer la rentabilité nette de vos placements et préparer la transmission, dans le strict respect du cadre légal.</p>
+            <p class="obj-goal">Objectif&nbsp;: gagner en rendement et en tranquillité.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="obj-card reveal delay-2">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 4-9 4 9 4 9-4-9-4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 10.5V15c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4.5M21 8v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Financer des études</h3>
+            <p>Anticiper le coût des études de vos enfants grâce à une épargne progressive et des enveloppes fiscalement avantageuses, sans déséquilibrer le budget familial.</p>
+            <p class="obj-goal">Objectif&nbsp;: offrir à vos enfants un avenir sans contrainte.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="obj-card reveal">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 8V6.5A2.5 2.5 0 0 1 10.5 4h3A2.5 2.5 0 0 1 16 6.5V8M3.5 12.5h17" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>Organiser son épargne</h3>
+            <p>Diversifier vos placements et planifier sur plusieurs horizons de temps pour donner un cap — et un sens — à chaque euro épargné.</p>
+            <p class="obj-goal">Objectif&nbsp;: sécuriser et faire fructifier votre capital.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="obj-card reveal delay-1">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2 4 5.5v5.1c0 5 3.4 9.6 8 10.9 4.6-1.3 8-5.9 8-10.9V5.5L12 2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.4-4.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Protéger sa famille</h3>
+            <p>Anticiper les imprévus grâce à des couvertures de prévoyance adaptées, préparer l'avenir des enfants et organiser sereinement la transmission.</p>
+            <p class="obj-goal">Objectif&nbsp;: garantir la sécurité des vôtres.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="obj-card reveal delay-2">
+            <div class="obj-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Épargner durable</h3>
+            <p>Allier performance financière et impact positif sur la société et l'environnement, avec des placements responsables alignés sur vos valeurs.</p>
+            <p class="obj-goal">Objectif&nbsp;: investir pour un avenir plus durable.</p>
+            <a href="#contact" class="link-arrow">En savoir plus</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= COMPRENDRE ======= -->
+    <section class="section comprendre" id="comprendre">
       <div class="container split">
         <div class="split-text">
-          <p class="eyebrow reveal">Le cabinet</p>
-          <h2 class="reveal delay-1">Un partenaire indépendant,<br>à chaque étape de votre vie</h2>
-          <p class="reveal delay-2">
-            Fondé sur une conviction simple — chaque patrimoine est unique —, le cabinet Ayrton
-            construit avec vous une stratégie patrimoniale globale, adaptée à votre situation,
-            à vos projets et à vos valeurs.
+          <h2 class="reveal">Comprendre la<br><em>gestion de patrimoine</em></h2>
+          <p class="reveal delay-1">
+            La gestion de patrimoine consiste à organiser, optimiser et développer l'ensemble
+            de vos actifs — financiers, immobiliers, professionnels — en fonction de vos
+            objectifs et de votre situation personnelle.
           </p>
-          <p class="reveal delay-2">
-            Notre indépendance nous permet de sélectionner en toute objectivité les solutions
-            les plus pertinentes du marché, sans lien capitalistique avec les établissements
-            financiers. Votre intérêt est notre seule boussole.
+          <p class="reveal delay-1">
+            Chez Ayrton, elle repose sur une conviction&nbsp;: il n'existe pas de bonne solution
+            sans une compréhension fine de votre situation. C'est pourquoi chaque
+            accompagnement commence par un bilan patrimonial complet.
           </p>
-          <ul class="checklist reveal delay-3">
-            <li>Conseil en investissements financiers réglementé</li>
-            <li>Approche patrimoniale globale : civile, fiscale et financière</li>
-            <li>Transparence totale sur les honoraires et rémunérations</li>
-            <li>Suivi personnalisé et points réguliers dans la durée</li>
-          </ul>
-        </div>
-        <div class="split-visual reveal delay-2" aria-hidden="true">
-          <div class="visual-card">
-            <img src="assets/logo-mark.svg" alt="" class="visual-mark">
-            <p class="visual-quote">« Organiser, valoriser et transmettre :<br>votre patrimoine mérite une vision d'ensemble. »</p>
+          <div class="reveal delay-2">
+            <a href="#contact" class="btn btn-gold">Prendre RDV avec un Conseiller</a>
           </div>
+        </div>
+        <div class="methode-card reveal delay-2">
+          <p class="methode-title">Notre méthode</p>
+          <ol class="methode-list">
+            <li><strong>Écoute &amp; découverte</strong><span>Un premier échange confidentiel et sans engagement.</span></li>
+            <li><strong>Audit patrimonial</strong><span>Une analyse complète&nbsp;: civile, fiscale, financière, immobilière.</span></li>
+            <li><strong>Stratégie sur mesure</strong><span>Des préconisations claires, chiffrées et hiérarchisées.</span></li>
+            <li><strong>Suivi dans la durée</strong><span>Des bilans réguliers pour ajuster au fil de votre vie.</span></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- ======= EXPERTISES ======= -->
-    <section class="section expertises" id="expertises">
+    <!-- ======= PROXIMITÉ ======= -->
+    <section class="section proximite">
       <div class="container">
-        <p class="eyebrow center reveal">Nos expertises</p>
-        <h2 class="center reveal delay-1">Un conseil global,<br>pour un patrimoine qui vous ressemble</h2>
-
-        <div class="cards-grid">
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2 4 5.5v5.1c0 5 3.4 9.6 8 10.9 4.6-1.3 8-5.9 8-10.9V5.5L12 2Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.4-4.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Protéger votre famille</h3>
-            <p>Anticiper les aléas de la vie grâce à des solutions de prévoyance adaptées, sécuriser vos proches et préparer sereinement l'avenir de vos enfants.</p>
-          </article>
-
-          <article class="card reveal delay-1">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 19h16M6 16l4-5 3.5 3L18 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.5 8H18v2.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Optimiser votre fiscalité</h3>
-            <p>Réduire votre impôt sur le revenu, maîtriser l'IFI et améliorer la rentabilité nette de vos investissements dans le strict respect du cadre légal.</p>
-          </article>
-
-          <article class="card reveal delay-2">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Préparer votre retraite</h3>
-            <p>Construire dès aujourd'hui des revenus complémentaires pour demain : PER, assurance-vie, immobilier locatif et stratégies de capitalisation.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 20v-9l8-6 8 6v9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9.5 20v-5h5v5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Investir dans l'immobilier</h3>
-            <p>Locatif direct, SCPI, démembrement, location meublée : bâtir un patrimoine immobilier solide, financé et fiscalement optimisé.</p>
-          </article>
-
-          <article class="card reveal delay-1">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Valoriser votre épargne</h3>
-            <p>Des allocations diversifiées et responsables, alignées sur votre horizon et votre profil de risque, avec une place de choix pour l'investissement durable.</p>
-          </article>
-
-          <article class="card reveal delay-2">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3v14M12 3l-4 4M12 3l4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 21h14M7 17h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Transmettre votre patrimoine</h3>
-            <p>Donations, démembrement, assurance-vie, pacte Dutreil : organiser une transmission apaisée et fiscalement maîtrisée à ceux qui vous sont chers.</p>
-          </article>
+        <h2 class="center reveal">Un Conseiller disponible<br><em>près de chez vous</em></h2>
+        <p class="section-sub center reveal delay-1">
+          Au cabinet, à votre domicile ou en visioconférence&nbsp;: nous sommes à vos côtés
+          pour vous aider à concrétiser vos projets.
+        </p>
+        <div class="villes reveal delay-2">
+          <span class="ville-chip">Paris &amp; sa région</span>
+          <span class="ville-chip">Lyon</span>
+          <span class="ville-chip">Bordeaux</span>
+          <span class="ville-chip">Marseille</span>
+          <span class="ville-chip">Nantes</span>
+          <span class="ville-chip">Lille</span>
+          <span class="ville-chip">Toulouse</span>
+          <span class="ville-chip chip-plus">…et partout en France en visio</span>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= APPROCHE ======= -->
-    <section class="section approche" id="approche">
-      <div class="container">
-        <p class="eyebrow center reveal">Notre approche</p>
-        <h2 class="center reveal delay-1">Une méthode éprouvée, en quatre étapes</h2>
-
-        <div class="steps">
-          <div class="step reveal">
-            <span class="step-number">01</span>
-            <h3>Écoute &amp; découverte</h3>
-            <p>Un premier échange confidentiel et sans engagement pour comprendre votre situation, vos projets et vos priorités.</p>
-          </div>
-          <div class="step reveal delay-1">
-            <span class="step-number">02</span>
-            <h3>Audit patrimonial</h3>
-            <p>Une analyse complète de votre patrimoine : civile, fiscale, financière et immobilière, pour identifier forces et axes d'optimisation.</p>
-          </div>
-          <div class="step reveal delay-2">
-            <span class="step-number">03</span>
-            <h3>Stratégie sur mesure</h3>
-            <p>Des préconisations claires et hiérarchisées, chiffrées et expliquées, pour décider en toute connaissance de cause.</p>
-          </div>
-          <div class="step reveal delay-3">
-            <span class="step-number">04</span>
-            <h3>Suivi dans la durée</h3>
-            <p>Une mise en œuvre accompagnée et des bilans réguliers pour ajuster votre stratégie au fil des évolutions de votre vie.</p>
-          </div>
-        </div>
-
         <div class="center reveal delay-3">
-          <a href="#contact" class="btn btn-gold">Demander un premier rendez-vous</a>
+          <a href="#contact" class="btn btn-light">Rencontrer un Conseiller</a>
         </div>
       </div>
     </section>
 
-    <!-- ======= ENGAGEMENTS ======= -->
-    <section class="section engagements">
+    <!-- ======= ARTICLES ======= -->
+    <section class="section articles" id="articles">
       <div class="container">
-        <p class="eyebrow center reveal">Nos engagements</p>
-        <h2 class="center reveal delay-1">La confiance se construit sur des principes</h2>
-        <div class="engagement-grid">
-          <div class="engagement reveal">
-            <h3>Indépendance</h3>
-            <p>Aucun lien capitalistique avec les banques ou compagnies d'assurance : nos recommandations ne servent que vos intérêts.</p>
+        <div class="section-head reveal">
+          <h2>Les derniers articles <em>Ayrton</em></h2>
+          <a href="#" class="link-arrow">Tout le blog</a>
+        </div>
+        <div class="articles-grid">
+          <article class="article-card reveal">
+            <div class="article-cover cover-1"><span class="article-tag">Placements</span></div>
+            <div class="article-body">
+              <h3>Quels placements privilégier en 2026&nbsp;?</h3>
+              <p>Taux, marchés, immobilier&nbsp;: notre lecture des opportunités de l'année pour investir avec discernement.</p>
+              <span class="article-date">10 juillet 2026</span>
+            </div>
+          </article>
+          <article class="article-card reveal delay-1">
+            <div class="article-cover cover-2"><span class="article-tag">Retraite</span></div>
+            <div class="article-body">
+              <h3>PER ou assurance-vie&nbsp;: que choisir pour sa retraite&nbsp;?</h3>
+              <p>Fiscalité à l'entrée, à la sortie, souplesse&nbsp;: le comparatif pour arbitrer selon votre situation.</p>
+              <span class="article-date">26 juin 2026</span>
+            </div>
+          </article>
+          <article class="article-card reveal delay-2">
+            <div class="article-cover cover-3"><span class="article-tag">Transmission</span></div>
+            <div class="article-body">
+              <h3>Donner de son vivant&nbsp;: mode d'emploi</h3>
+              <p>Abattements, démembrement, donation-partage&nbsp;: les leviers pour transmettre en douceur.</p>
+              <span class="article-date">12 juin 2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= ESPACE CLIENT ======= -->
+    <section class="section espace" id="espace-client">
+      <div class="container split">
+        <div class="phone-wrap reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-header">
+                <img src="assets/logo-mark.svg" alt="" class="phone-logo">
+                <span>Bonjour Claire</span>
+              </div>
+              <div class="phone-card">
+                <span class="phone-label">Patrimoine global</span>
+                <span class="phone-amount">648 250 €</span>
+                <span class="phone-trend">▲ +4,2 % cette année</span>
+              </div>
+              <div class="phone-bars">
+                <div class="phone-bar" style="height:34%"></div>
+                <div class="phone-bar" style="height:52%"></div>
+                <div class="phone-bar" style="height:44%"></div>
+                <div class="phone-bar" style="height:68%"></div>
+                <div class="phone-bar tall" style="height:84%"></div>
+              </div>
+              <div class="phone-row"><span>Assurance vie</span><strong>212 400 €</strong></div>
+              <div class="phone-row"><span>Immobilier</span><strong>385 000 €</strong></div>
+              <div class="phone-row"><span>PER</span><strong>50 850 €</strong></div>
+            </div>
           </div>
-          <div class="engagement reveal delay-1">
-            <h3>Transparence</h3>
-            <p>Honoraires et rémunérations présentés clairement, avant toute mission. Pas de frais cachés, jamais.</p>
-          </div>
-          <div class="engagement reveal delay-2">
-            <h3>Confidentialité</h3>
-            <p>Vos informations sont protégées par le secret professionnel et traitées conformément au RGPD.</p>
-          </div>
-          <div class="engagement reveal delay-3">
-            <h3>Cadre réglementé</h3>
-            <p>Cabinet enregistré à l'ORIAS et adhérent d'une association professionnelle agréée par l'AMF.</p>
+        </div>
+        <div class="split-text">
+          <h2 class="reveal">Découvrez votre<br><em>espace client&nbsp;!</em></h2>
+          <p class="reveal delay-1">
+            Suivez vos contrats et la valeur de votre patrimoine en temps réel, retrouvez vos
+            documents et échangez avec votre Conseiller à tout moment, depuis votre ordinateur
+            ou votre téléphone.
+          </p>
+          <ul class="checklist reveal delay-2">
+            <li>Vision consolidée de tous vos contrats</li>
+            <li>Documents et reportings disponibles 24h/24</li>
+            <li>Messagerie sécurisée avec votre Conseiller</li>
+            <li>Prise de rendez-vous en ligne</li>
+          </ul>
+          <div class="reveal delay-3">
+            <a href="#contact" class="btn btn-gold">En savoir plus</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======= TÉMOIGNAGES ======= -->
-    <section class="section temoignages" id="temoignages">
+    <!-- ======= PARTENAIRES ======= -->
+    <section class="section partenaires">
       <div class="container">
-        <p class="eyebrow center reveal">Ils nous font confiance</p>
-        <h2 class="center reveal delay-1">Paroles de clients</h2>
-        <div class="quotes-grid">
-          <figure class="quote reveal">
-            <blockquote>
-              « Une écoute rare et des explications limpides. Pour la première fois, j'ai le sentiment
-              d'avoir une vision claire de mon patrimoine et un cap pour les années à venir. »
-            </blockquote>
-            <figcaption>Claire M. — chef d'entreprise</figcaption>
-          </figure>
-          <figure class="quote reveal delay-1">
-            <blockquote>
-              « L'audit patrimonial a révélé des optimisations auxquelles nous n'aurions jamais pensé.
-              Un accompagnement rigoureux, humain et sans jargon. »
-            </blockquote>
-            <figcaption>Julien &amp; Sophie R. — professions libérales</figcaption>
-          </figure>
-          <figure class="quote reveal delay-2">
-            <blockquote>
-              « La transmission de notre entreprise familiale a été préparée avec beaucoup de finesse.
-              Nous recommandons Ayrton les yeux fermés. »
-            </blockquote>
-            <figcaption>Bernard L. — dirigeant retraité</figcaption>
-          </figure>
+        <h2 class="center reveal">Des partenaires <em>connus &amp; reconnus&nbsp;!</em></h2>
+        <p class="section-sub center reveal delay-1">
+          Compagnies d'assurance, sociétés de gestion, banques privées&nbsp;: nous sélectionnons
+          nos partenaires en toute indépendance, dans votre seul intérêt.
+        </p>
+        <div class="partners-row reveal delay-2">
+          <span class="partner-logo">MERIDIAN&nbsp;AM</span>
+          <span class="partner-logo">CAP&amp;VIE</span>
+          <span class="partner-logo">ALTIUS&nbsp;GESTION</span>
+          <span class="partner-logo">PIERRE&amp;PATRIMOINE</span>
+          <span class="partner-logo">NORDIC&nbsp;LIFE</span>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= BANDEAU CTA ======= -->
-    <section class="cta-banner">
-      <div class="container center">
-        <h2 class="reveal">Et si nous parlions de votre patrimoine&nbsp;?</h2>
-        <p class="reveal delay-1">Le premier entretien est confidentiel et sans engagement.</p>
-        <a href="#contact" class="btn btn-dark reveal delay-2">Prendre rendez-vous</a>
       </div>
     </section>
 
@@ -277,11 +402,10 @@
     <section class="section contact" id="contact">
       <div class="container split">
         <div class="split-text">
-          <p class="eyebrow reveal">Contact</p>
-          <h2 class="reveal delay-1">Rencontrons-nous</h2>
-          <p class="reveal delay-2">
-            Au cabinet, en visioconférence ou à votre domicile : nous nous adaptons
-            à vos disponibilités.
+          <h2 class="reveal">Faites comme eux,<br><em>rencontrons-nous&nbsp;!</em></h2>
+          <p class="reveal delay-1">
+            Le premier rendez-vous est offert, confidentiel et sans engagement.
+            Nous revenons vers vous sous 24h ouvrées.
           </p>
           <ul class="contact-list reveal delay-2">
             <li>
@@ -322,11 +446,12 @@
             <label for="sujet">Votre projet</label>
             <select id="sujet" name="sujet">
               <option value="Bilan patrimonial">Bilan patrimonial</option>
-              <option value="Optimisation fiscale">Optimisation fiscale</option>
-              <option value="Préparation retraite">Préparation de la retraite</option>
-              <option value="Investissement immobilier">Investissement immobilier</option>
-              <option value="Épargne et placements">Épargne et placements</option>
-              <option value="Transmission">Transmission</option>
+              <option value="Préparer ma retraite">Préparer ma retraite</option>
+              <option value="Optimiser ma fiscalité">Optimiser ma fiscalité</option>
+              <option value="Financer des études">Financer des études</option>
+              <option value="Organiser mon épargne">Organiser mon épargne</option>
+              <option value="Protéger ma famille">Protéger ma famille</option>
+              <option value="Épargner durable">Épargner durable</option>
               <option value="Autre">Autre</option>
             </select>
           </div>
@@ -336,7 +461,7 @@
           </div>
           <button type="submit" class="btn btn-gold btn-block">Envoyer ma demande</button>
           <p class="form-note">* Champs obligatoires. Vos données restent confidentielles et ne sont jamais transmises à des tiers.</p>
-          <p class="form-success" id="form-success" hidden>Merci ! Votre messagerie va s'ouvrir pour finaliser l'envoi.</p>
+          <p class="form-success" id="form-success" hidden>Merci&nbsp;! Votre messagerie va s'ouvrir pour finaliser l'envoi.</p>
         </form>
       </div>
     </section>
@@ -351,19 +476,27 @@
         <span class="brand-name">AYRTON</span>
         <span class="brand-rule" aria-hidden="true"></span>
         <p>Cabinet indépendant de gestion de patrimoine.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.2v.1M10.5 17.5v-8m0 3.2c0-2 1.6-3.2 3.3-3.2 1.9 0 3.2 1.4 3.2 3.6v4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8.5H13c-.8 0-1.5.7-1.5 1.5v10m-2.5-7h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M15.5 4.5h-2A3.5 3.5 0 0 0 10 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 9.5 4 2.5-4 2.5Z" fill="currentColor"/></svg></a>
+        </div>
       </div>
-      <nav class="footer-col" aria-label="Plan du site">
-        <h4>Le cabinet</h4>
-        <a href="#cabinet">Qui sommes-nous</a>
-        <a href="#approche">Notre approche</a>
-        <a href="#temoignages">Témoignages</a>
+      <nav class="footer-col" aria-label="Objectifs">
+        <h4>Objectifs</h4>
+        <a href="#objectifs">Préparer sa retraite</a>
+        <a href="#objectifs">Optimiser sa fiscalité</a>
+        <a href="#objectifs">Organiser son épargne</a>
+        <a href="#objectifs">Protéger sa famille</a>
+        <a href="#objectifs">Épargner durable</a>
       </nav>
-      <nav class="footer-col" aria-label="Expertises">
-        <h4>Expertises</h4>
-        <a href="#expertises">Protection de la famille</a>
-        <a href="#expertises">Fiscalité &amp; retraite</a>
-        <a href="#expertises">Immobilier &amp; épargne</a>
-        <a href="#expertises">Transmission</a>
+      <nav class="footer-col" aria-label="Le cabinet">
+        <h4>Le cabinet</h4>
+        <a href="#comprendre">Notre méthode</a>
+        <a href="#articles">Le blog</a>
+        <a href="#espace-client">Espace client</a>
+        <a href="#contact">Prendre RDV</a>
       </nav>
       <div class="footer-col">
         <h4>Contact</h4>
@@ -382,7 +515,7 @@
       </p>
       <p class="footer-bottom">
         <span>© 2026 Ayrton. Tous droits réservés.</span>
-        <span><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></span>
+        <span><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a> · <a href="#">Politique de cookies</a></span>
       </p>
     </div>
   </footer>

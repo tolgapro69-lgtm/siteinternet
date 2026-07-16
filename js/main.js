@@ -1,9 +1,9 @@
 // ===== AYRTON — interactions du site =====
 
-// En-tête : fond opaque après défilement
+// En-tête : ombre après défilement
 const header = document.querySelector('.site-header');
 window.addEventListener('scroll', () => {
-  header.classList.toggle('scrolled', window.scrollY > 40);
+  header.classList.toggle('scrolled', window.scrollY > 30);
 }, { passive: true });
 
 // Menu mobile
@@ -17,11 +17,32 @@ navToggle.addEventListener('click', () => {
   navToggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
 });
 
+// Méga-menu « Nos solutions » : survol sur ordinateur, clic partout
+const navItem = document.querySelector('.nav-item.has-menu');
+const menuTrigger = navItem.querySelector('.menu-trigger');
+const hoverCapable = window.matchMedia('(hover: hover) and (min-width: 1081px)');
+
+function setMenu(open) {
+  navItem.classList.toggle('open', open);
+  menuTrigger.setAttribute('aria-expanded', String(open));
+}
+
+menuTrigger.addEventListener('click', () => setMenu(!navItem.classList.contains('open')));
+
+navItem.addEventListener('mouseenter', () => { if (hoverCapable.matches) setMenu(true); });
+navItem.addEventListener('mouseleave', () => { if (hoverCapable.matches) setMenu(false); });
+
+document.addEventListener('click', (e) => {
+  if (!navItem.contains(e.target)) setMenu(false);
+});
+
+// Fermer le menu mobile après un clic sur un lien
 mainNav.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => {
     mainNav.classList.remove('open');
     navToggle.classList.remove('open');
     navToggle.setAttribute('aria-expanded', 'false');
+    setMenu(false);
   });
 });
 
@@ -36,33 +57,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 
 document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-// Compteurs animés des chiffres clés
-function animateCount(el) {
-  const target = parseInt(el.dataset.count, 10);
-  const suffix = el.dataset.suffix || '';
-  const duration = 1600;
-  const start = performance.now();
-
-  function tick(now) {
-    const progress = Math.min((now - start) / duration, 1);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    el.innerHTML = Math.round(target * eased) + suffix;
-    if (progress < 1) requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-}
-
-const statsObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      animateCount(entry.target);
-      statsObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.6 });
-
-document.querySelectorAll('.stat-number').forEach((el) => statsObserver.observe(el));
 
 // Formulaire de contact : ouvre la messagerie avec un e-mail pré-rempli.
 // Pour un envoi direct sans messagerie, brancher un service comme Formspree
