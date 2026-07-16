@@ -826,6 +826,8 @@ p { margin-bottom: 1rem; }
 
 .partner-logo:hover { color: var(--gold-dark); }
 
+.partners-cta { margin-top: 2.6rem; }
+
 /* ---------- Contact ---------- */
 
 .contact { background: var(--ivory); }
@@ -1022,7 +1024,7 @@ p { margin-bottom: 1rem; }
   .nav-buttons .btn { padding: 0.55rem 1.1rem; font-size: 0.8rem; }
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .nav-toggle { display: flex; }
 
   .main-nav {

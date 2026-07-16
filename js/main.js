@@ -20,7 +20,7 @@ navToggle.addEventListener('click', () => {
 // Méga-menu « Nos solutions » : survol sur ordinateur, clic partout
 const navItem = document.querySelector('.nav-item.has-menu');
 const menuTrigger = navItem.querySelector('.menu-trigger');
-const hoverCapable = window.matchMedia('(hover: hover) and (min-width: 1081px)');
+const hoverCapable = window.matchMedia('(hover: hover) and (min-width: 1201px)');
 
 function setMenu(open) {
   navItem.classList.toggle('open', open);

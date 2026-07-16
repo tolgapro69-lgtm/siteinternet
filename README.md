@@ -20,14 +20,14 @@ assets/logo-mark.svg  Monogramme « A » recréé en SVG (remplaçable par votre
 ## Sections de la page
 
 1. Barre supérieure (téléphone, e-mail, espace client)
-2. Héro « Décidez de votre avenir en toute confiance ! » + pastilles flottantes
+2. Héro « Décidez de votre avenir en toute simplicité ! » + pastilles flottantes
 3. Chiffres clés (850+ familles, 120 M€, 4,9/5)
 4. Une solution pensée pour concrétiser vos objectifs (3 étapes)
 5. Une approche adaptée à vos projets de vie (6 objectifs)
 6. Comprendre la gestion de patrimoine + notre méthode
 7. Un Conseiller disponible près de chez vous (villes)
-8. Les derniers articles (blog)
-9. Espace client (maquette téléphone)
+8. Les derniers articles (6 articles du blog)
+9. Découvrir l'application Ayrton (maquette téléphone)
 10. Partenaires
 11. Contact (formulaire) et pied de page
 
