@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" role="img" aria-label="Ayrton">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8d7038"/>
+      <stop offset="0.45" stop-color="#d9bc7f"/>
+      <stop offset="0.75" stop-color="#b3945c"/>
+      <stop offset="1" stop-color="#93763f"/>
+    </linearGradient>
+  </defs>
+  <!-- Jambe gauche (courte) -->
+  <polygon points="84,62 96,80 69,176 50,176" fill="url(#gold)"/>
+  <!-- Jambe droite (longue) -->
+  <polygon points="104,14 127,30 158,176 136,176" fill="url(#gold)"/>
+</svg>
