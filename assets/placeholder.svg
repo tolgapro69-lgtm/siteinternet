@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Image à venir">
+  <rect width="800" height="600" fill="#efedea"/>
+  <g fill="none" stroke="#c7c3bc" stroke-width="3">
+    <circle cx="400" cy="252" r="34"/>
+    <path d="M250 388 L360 300 L440 366 L520 306 L560 340" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="232" y="176" width="336" height="248" rx="8"/>
+  </g>
+  <text x="400" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#b6b1a8">IMAGE</text>
+</svg>
